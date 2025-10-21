@@ -66,6 +66,36 @@ button:active{
 }
 
 /* 1. Mobile (portrait) - ≤ 480px */
+/* Large Phones (414px and below) */
+@media (max-width: 414px) {
+    body {
+        width: 90%;
+    }
+
+    #calculator {
+        max-width: 280px;
+    }
+
+    #display {
+        font-size: 2.2rem;
+        padding: 10px;
+        
+    }
+
+    #keys {
+        gap: 8px;
+        padding: 15px;
+        width: 97.5%;
+    }
+
+    button {
+        width: 58px;
+        height: 52px;
+        font-size: 1.6rem;
+    }
+}
+
+
 @media (max-width: 480px) {
     body {
         width: 100%;
